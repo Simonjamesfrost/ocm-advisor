@@ -1,0 +1,13 @@
+Name,Role,Department,Influence,Interest,Known_Sentiment,CPIG
+Sarah Chen,CFO / Project Sponsor,Finance,High,High,Supportive — driving the project,Governance
+James Whitfield,Project Manager (IT),IT,High,High,Supportive — project lead,Provider
+David Lowe,Procurement Manager,Procurement,High,High,Resistant — prefers current process,Provider
+Karen Patel,Head of Finance,Finance,High,High,Cautious — worried about disruption to team,Provider
+Mark Osei,HR Director,HR,Medium,Medium,Neutral — supportive but limited bandwidth,Provider
+Linda Barker,IT Director,IT,High,Medium,Supportive but concerned about IT capacity,Provider
+Tom Hughes,Finance Systems Lead,Finance,Medium,High,Enthusiastic — wants modernisation,Provider
+Regional Manager Group,6 regional managers,Operations,Medium,Medium,Unaware — not yet engaged,Customer
+Finance Team,45 finance staff,Finance,Low,High,Anxious — previous failed ERP project,Customer
+Procurement Team,28 procurement staff,Procurement,Low,High,Mixed — aware but uncertain,Customer
+HR Team,12 HR staff,HR,Low,Medium,Neutral,Customer
+IT Team,8 IT staff,IT,Medium,High,Supportive but stretched,Provider

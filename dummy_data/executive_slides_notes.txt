@@ -1,0 +1,43 @@
+ERP MIGRATION — EXECUTIVE BRIEFING SLIDES
+Meridian Services Ltd — Programme Update December 2025
+
+SLIDE 1: WHY ARE WE DOING THIS?
+- SAP R/2 reaches end-of-life December 2026 — no security patches after this date
+- Cannot meet HMRC Making Tax Digital (MTD) Phase 2 requirements
+- Month-end close takes 12 days — industry benchmark is 3-5 days
+- 100% of purchase orders are paper-based — risk of loss, delay, no audit trail
+- Leadership has no real-time financial visibility
+
+SLIDE 2: WHAT ARE WE IMPLEMENTING?
+- Microsoft Dynamics 365 Finance & Operations (cloud)
+- Hosted on Azure — no on-premise servers after go-live
+- Integrated with existing Microsoft 365 environment
+- Power BI dashboards for real-time reporting
+- Digital purchase order workflow replacing paper process
+
+SLIDE 3: WHO IS AFFECTED?
+- 180 employees across Finance, Procurement, HR and IT
+- 6 regional office locations (Manchester, Leeds, Birmingham, Bristol, Edinburgh, London HQ)
+- All finance and procurement processes will change
+- New login systems, new interfaces, new ways of approving and processing transactions
+
+SLIDE 4: WHAT HAPPENED LAST TIME?
+- 2019: Previous ERP project (Oracle) cancelled after 18 months and £800K spend
+- Reasons: Poor requirements gathering, insufficient training, user resistance, scope creep
+- Finance team particularly affected — lost confidence in large IT projects
+- This time: phased approach, dedicated training, business-led not IT-led
+
+SLIDE 5: TIMELINE
+- Jan-Mar 2026: Design and configuration
+- Apr-Jun 2026: Build and user acceptance testing
+- Jul-Aug 2026: Training and parallel running
+- Sep 2026: Go-live
+- Oct 2026: SAP decommission
+- Hypercare support: 3 months post go-live
+
+SLIDE 6: WHAT WE NEED FROM LEADERS
+- Visible, active sponsorship from CFO and directors
+- Release staff for training — minimum 3 days per person
+- Appoint departmental change champions
+- Communicate positively and consistently about the change
+- Address the 2019 concerns head-on with staff

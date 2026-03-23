@@ -1,0 +1,42 @@
+PROJECT BRIEF: New Expense Claim Form
+
+Department: Finance
+Submitted by: Karen Patel, Head of Finance
+Date: March 2026
+
+SUMMARY
+We are replacing the current paper-based expense claim form with a new Word template.
+The new template adds a cost centre field and a manager signature box which were missing
+from the old form. The old form will be retired on 1 April 2026.
+
+REASON FOR CHANGE
+Internal audit flagged that 30% of expense claims are missing cost centre codes,
+causing delays in month-end reconciliation. The new form makes the cost centre field
+mandatory and clearer.
+
+WHO IS AFFECTED
+- 45 Finance staff who process claims
+- Approximately 180 staff across the business who submit expense claims
+- Change is to the form template only — the approval process and system remain the same
+
+WHAT IS CHANGING
+- Old Word form replaced with new Word form (same process, different template)
+- New mandatory field: Cost Centre Code
+- New field: Line Manager signature (was optional, now required)
+- Form available on intranet from 1 April
+
+WHAT IS NOT CHANGING
+- Expense approval process
+- Finance system (expenses still submitted by email to finance@meridian.com)
+- Reimbursement timelines
+- Policy on what can be claimed
+
+TIMELINE
+- 21 March: New form finalised
+- 24 March: Comms sent to all staff
+- 1 April: Old form retired, new form only accepted
+- Ongoing: Finance team to return incomplete forms
+
+RISKS
+- Some staff may continue using the old form after 1 April if not informed
+- Staff may not know their cost centre code
